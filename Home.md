@@ -5,7 +5,10 @@ Welcome to the strava_fsp wiki!
 
 [strava_fsp Heroku]() 
 
-+ [MVP list](mvp-list)
+
+
+
++ [MVP List](mvp-list)
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
