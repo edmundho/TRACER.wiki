@@ -1,16 +1,16 @@
-Functional Component Hierarchy
+# Functional Component Hierarchy
 
 * `Root`
   * `App`
     * `NavBar`
-    * Status/Profile `Sidebar` (Left)
-    * `ActivityFeed`
+    * `MainPage`
     * `Footer`
 
-NavBar
+## NavBar
 
 * `NavBar`
   * Components
     * `SessionButtonsContainer` + `SessionButtons`
       * State: `session`
 
+![](https://photos.app.goo.gl/3ThDfr37MQw9xmJw2)
