@@ -7,9 +7,10 @@ Functional Component Hierarchy
     * `ActivityFeed`
     * `Footer`
 
-Nav Bar
+NavBar
 
-* Nav Bar
+* `NavBar`
   * Components
     * `SessionButtonsContainer` + `SessionButtons`
       * State: `session`
+
