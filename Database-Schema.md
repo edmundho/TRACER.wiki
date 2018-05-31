@@ -1,1 +1,44 @@
-d
+## users
+```
+users	column name	data type	details
+	username	string	        not null, unique, indexed
+	id	        integer	        not null, primary key
+	password_digest	string	        not null
+	session_token	string	        not null, indexed, unique
+	first_name	string	        not null
+	last_name	string	        not null
+	birthday	string	        not null
+	profile_pic	image	
+```
+		
+## routes (activities)
+```
+routes	column name	data type	details
+	id	            integer	not null, primary key
+	user_id	            integer	not null, foreign key, indexed
+	type	                	not null, indexed, bike/run
+	date	            date        not null, indexed
+	start_time	    date	not null
+	end_time	    date	not null
+	distance	    integer	not null
+	elevation	    integer	not null
+	map_url	            string	not null
+```
+
+## photos			
+```
+photos	column name	data type	details
+	id	         integer	not null, primary key
+	url	          string	not null
+	author_id	 integer	not null, foreign key, indexed
+	route_id	 integer	not null, foreign key, indexed
+```
+	
+## comments		
+```
+comments	column name	data type	details
+	        id	         integer	not null, primary key
+	        body	            text	not null
+	        author_id	 integer	not null, foreign key
+	        route_id 	 integer	not null, foreign key
+```
