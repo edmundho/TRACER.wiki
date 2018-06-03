@@ -1,6 +1,3 @@
-
-
-```javascript
 {
   entities: {
     users: {
@@ -10,9 +7,9 @@
         firstName: 'firstname',
         lastName: 'lastname',
         birthday: 'birthday',
-        lastActivity_id: "route_id",
+        lastActivityId: "routeId",
         profilePic: "url",
-        routes: [
+        routeIds: [
           1, 2, 3, 4
         ]
       },
@@ -22,9 +19,9 @@
         firstName: 'firstname',
         lastName: 'lastname',
         birthday: 'birthday',
-        lastActivity_id: "route_id",
+        lastActivityId: "routeId",
         profilePic: "url",
-        routes: [
+        routeIds: [
           5, 6
         ]
       },
@@ -34,9 +31,9 @@
         firstName: 'firstname',
         lastName: 'lastname',
         birthday: 'birthday',
-        lastActivity_id: "route_id",
+        lastActivityId: "routeId",
         profilePic: "url",
-        routes: [
+        routeIds: [
           7, 8
         ]
       }
@@ -44,7 +41,8 @@
     routes: {
       1: {
         id: 1,
-        user_id: 2,
+        userId: 2,
+        title: "title",
         type: "bike",
         date: 2017,
         startTime: 1630,
@@ -52,16 +50,17 @@
         distance: 10000,
         elevation: 500,
         map: "url",
-        photos: [
+        photoIds: [
           1, 2, 3, 4
         ],
-        comments: [
+        commentIds: [
           1, 2, 3, 4
         ]
       },
       2: {
         id: 2,
-        user_id: 1,
+        userId: 1,
+        title: "title2",
         type: "run",
         date: 2017,
         startTime: 1630,
@@ -69,10 +68,10 @@
         distance: 10000,
         elevation: 500,
         map: "url",
-        photos: [
+        photoIds: [
           8, 29, 7, 11
         ],
-        comments: [
+        commentIds: [
           5, 6, 8, 9
         ]
       }
@@ -81,28 +80,28 @@
       1: {
         id: 1,
         url: "url",
-        author_id: "id",
-        route_id: "route_id"
+        authorId: "id",
+        routeId: "routeId"
       },
       2: {
         id: 2,
         url: "url",
-        author_id: "id",
-        route_id: "route_id"
+        authorId: "id",
+        routeId: "routeId"
       }
     },
     comments: {
       1: {
         id: 1,
         body: "comment body",
-        author_id: "id",
-        route_id: "route_id"
+        authorId: "id",
+        routeId: "routeId"
       },
       2: {
         id: 2,
         body: "comment body",
-        author_id: "id",
-        route_id: "route_id"
+        authorId: "id",
+        routeId: "routeId"
       }
     }
   },
