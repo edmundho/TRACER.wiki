@@ -16,6 +16,7 @@ users	column name	data type	details
 routes	column name	data type	details
 	id	            integer	not null, primary key
 	user_id	            integer	not null, foreign key, indexed
+        title               string      not null
 	type	                	not null, indexed, bike/run
 	date	            date        not null, indexed
 	start_time	    date	not null
