@@ -1,4 +1,4 @@
-# Strava
+##  Strava Clone MVP List
 * Creating Routes
 * Saving Workouts
 * Workout Feed
