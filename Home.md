@@ -12,4 +12,4 @@ Welcome to the strava_fsp wiki!
 + [Schema](database-schema)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy with Wireframes](component-hierarchy-wireframes)
++ [Component Hierarchy with Wireframes](component-hierarchy-with-wireframes)
