@@ -1,4 +1,4 @@
-* Strava
+# Strava
 * Creating Routes
 * Saving Workouts
 * Workout Feed
