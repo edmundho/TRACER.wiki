@@ -10,7 +10,10 @@
 ### Main Page
 * Containers
   * `RoutesIndexContainer` (friend activity feed)/`ProfileIndexContainer` (own feed)
-    * `RoutesIndexItem`
+    * `RoutesIndexItem` component
+  * `StatsSidebarContainer`
+    * `StatsSidebar` component
+
 
 ![](https://lh3.googleusercontent.com/y5zJE_b2P9EnjZt3Sp4k0Zg6zqmX-q0oqy4sUu0qPr_TFHh7sxU8WwJJNDRSoohu9LdHva3zU5do3J5-ALJktA6CLT2NcOWSR6_KLmAXTms4VXiEWIOokcRUdXM8iyevjbfauKncMi4gPbnwNIkkmyRu9ba-bTYWY9SqqJ1ODr7BgNSrtBm1BiByfbYZASMpASqYxgjXqzVFpBi8zLW2L-UIi0A6mQLxzu2vNqxUxMl3yGR5vg-1AbtwLcVTFjz8q6p3snvU4QYr8uV6qltfcB5ye4FL7nsN0jShPyVUobZjyLF2r2rYISPPYWd8QBSHLGYqX03haKF1F-TQRjCiL-QXa9__Bg7WVrwJM2uDiQw8AKEl6rgGhfMQlUy4pEh9oU4cLRgpwYWFUair4QhyhMFoOHy1k46JOGmVf4mTSOQVeWrY242OfglBQs-awcwM59RfSoFEQbbo9H914VYdwM9pHqNu3_nKVehiXg-DyAlIVj-UbNOkEexrikiyy-ew2ObJZHoDQuzFKUFKxVDJufuqLICGyAIcHLZcD-fcWsTURoCM3qapdjbc4ZieiYt-5rNMLEsNjrN6yC3VzemRZKHXkM31mI9i7peGX0A1AhKeVjmoiKwkdwJeaNT74n0pA4BqXk4wjcnjPvS2OVt-51lr8a_pUPdoMA=w1920-h1080-no)
 
@@ -51,9 +54,10 @@
 * `RoutesContainer`
   * `RoutesIndex`
     * `RoutesIndexItem`
+  * `RouteShowContainer`
+    * `RouteShow`
 
-### New Activity
-* Activity Form
+### New Activity/Route
+* `RouteForm`
+  * `RouteBuilder` component
 
-### New Route
-* Route Builder
