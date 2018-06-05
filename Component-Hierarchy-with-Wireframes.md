@@ -73,6 +73,7 @@
     * `RouteShow`
     * Route: `/routes/:id`
     * State: `routes[:id]`, `comments[:id]`, `photos[:id]`, `users[:id]`
+![](https://lh3.googleusercontent.com/eAtbstJ3sc-ewz4-wB9T9QUsfBwvdA_zMWKl-Czseh3WuAkgBcmpyG9qoiKrlvio7Pe6z7Z1YDgt6dR5tTw_di6J373btM2fBP2WJHYlUBBtOjMcofyk2y_GMSfZM8iz2iNiTEizJ9Vz4VlNNtJ9jLMMnGOJRaGLUSIDYywqQv704Jo73702TxEwcOlSuAyVGgzNKdyB6Svq_58BVUsSpzCicRT3_jLDSAwjltZ3kkdbFyFXu9xjbVUpQkpIlr6n18g0TLdGQWESN_nJjoBcH6b3ibL0Ea3eB43CzoVLUT2hBlyUOGmoKQRz533rf4Gc_XKCdwppKPWmz7ucUHK3pInIRZSvCONeraXCSZ0avQGyyh2K40ExUJJLwCBtWMGlKj03UnseqivX79JBMZO3E7317s65oc1PnS55IVrpB4WhvhKXDKX5sEjx_ORoLNKrvXB_zl9KzPyJiUQh0CUTwxj5cKJyv6189-yBRsqNh3nReEZa9oO6xlM6YRFGlOQoHz3NkZHGBK_Q_MGQZX8Vki_oLUNEtGXd9p8dhoKKO_QWqUwBTwxTRwscq_FJdB9Ci6tJeOwvjD8jqnpHTilVW8LZSyk7zTXuCzGtGMul=w1920-h1080-no)
 
 
 ### New Activity/Route
