@@ -66,12 +66,14 @@
     * Route: `/routes`
     * `RoutesIndexItem`
     * State: `routes[:id]`, `users[:id]`
+![](https://lh3.googleusercontent.com/TsU4gaCI3IEXgbM4Y-bD6LpiqTeor92v0fv9-X5ESMMYnxVtaeNJ58tAzOXv3JmMzb1yFpZA3vKUfrfAXVso3N3ujPdv1kg7yqxHBWLwAEwy722iSgZjgzhQ9Fx7wKav5_qibud3s3sUpZJ8S5-eLfS5qKiM4vUREN7RgDclB7p3zNwU3VFpYNHrDMiKMnhG1v9QRCB7B5F44WK1FqMD2fnxWPYEz-_PTnEO1ansQW4X_5p1d00JxCh-Wc1RMCkZ9ph9EB5b8HMe3Q-3gzFg1ek4ot2uSvyWPpb0x_-he1w6SKeZs-4ohQ9By8NxEw1un1dZwGPwTjAObLcvD33QcABmaivmDWvHe5jExMBkbMt32HjESKfFIYSQ4CXv69XQ5ybAWCFCqpqthpsySdpeKZEyTpHq3Bv200llDpXtu4cxQHR_dlqLcx5EwhHYEdVcToSzs8j-62Tm3KhoCMLaH7FTJkSCiDXEtxEjmQBIFS-js1w_FygN69Fn7oTRm2_OhP8K2tDCwTxnHLNuQGKNFU8xLLdPjRdWENcsH7GXbPR2MnxtNUCFT8iNaiirAFWVL-Pxk1o0lVSSBt4uDZHHqSSbP5Py9FfnnxPKIS_EkuWmNU_0Jo489jNj97QaxVbOkAPygBgBuGaM-pSXpVFyqZ7Wcu_Qd7B7-w=w1920-h1080-no)
+
+
   * `RouteShowContainer` 
     * `RouteShow`
     * Route: `/routes/:id`
     * State: `routes[:id]`, `comments[:id]`, `photos[:id]`, `users[:id]`
 
-![](https://lh3.googleusercontent.com/TsU4gaCI3IEXgbM4Y-bD6LpiqTeor92v0fv9-X5ESMMYnxVtaeNJ58tAzOXv3JmMzb1yFpZA3vKUfrfAXVso3N3ujPdv1kg7yqxHBWLwAEwy722iSgZjgzhQ9Fx7wKav5_qibud3s3sUpZJ8S5-eLfS5qKiM4vUREN7RgDclB7p3zNwU3VFpYNHrDMiKMnhG1v9QRCB7B5F44WK1FqMD2fnxWPYEz-_PTnEO1ansQW4X_5p1d00JxCh-Wc1RMCkZ9ph9EB5b8HMe3Q-3gzFg1ek4ot2uSvyWPpb0x_-he1w6SKeZs-4ohQ9By8NxEw1un1dZwGPwTjAObLcvD33QcABmaivmDWvHe5jExMBkbMt32HjESKfFIYSQ4CXv69XQ5ybAWCFCqpqthpsySdpeKZEyTpHq3Bv200llDpXtu4cxQHR_dlqLcx5EwhHYEdVcToSzs8j-62Tm3KhoCMLaH7FTJkSCiDXEtxEjmQBIFS-js1w_FygN69Fn7oTRm2_OhP8K2tDCwTxnHLNuQGKNFU8xLLdPjRdWENcsH7GXbPR2MnxtNUCFT8iNaiirAFWVL-Pxk1o0lVSSBt4uDZHHqSSbP5Py9FfnnxPKIS_EkuWmNU_0Jo489jNj97QaxVbOkAPygBgBuGaM-pSXpVFyqZ7Wcu_Qd7B7-w=w1920-h1080-no)
 
 ### New Activity/Route
 * `RouteForm`
