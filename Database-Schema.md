@@ -1,4 +1,4 @@
-## users
+`users`
 ```
 users	column name	data type	details
 	username	string	        not null, unique, indexed
@@ -11,7 +11,7 @@ users	column name	data type	details
 	profile_pic	image	
 ```
 		
-## routes (activities)
+`routes` ### (activities)
 ```
 routes	column name	data type	details
 	id	            integer	not null, primary key
@@ -26,16 +26,16 @@ routes	column name	data type	details
 	map_url	            string	not null
 ```
 
-## photos			
-```
-photos	column name	data type	details
-	id	         integer	not null, primary key
-	url	          string	not null
-	author_id	 integer	not null, foreign key, indexed
-	route_id	 integer	not null, foreign key, indexed
-```
+`photos`			
+**column name**	**data type**	**details**
+:----------:    :--------:      :----------------------------:
+id	         integer	not null, primary key
+url	          string	not null
+author_id	 integer	not null, foreign key, indexed
+route_id	 integer	not null, foreign key, indexed
+
 	
-## comments		
+`comments`		
 ```
 comments	column name	data type	details
 	        id	         integer	not null, primary key
