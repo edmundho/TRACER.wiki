@@ -20,7 +20,7 @@ username |	string	    |   not null, unique, indexed
 `id`	     |     integer  |	not null, primary key
 `user_id`	      |      integer  |	not null, foreign key, indexed
 `title`          |     string  |    not null
-`type`	       |    bike/run      |	not null, indexed
+`type`	       |    integer      |	not null, indexed, rails enum
 `date`	       |     date    |    not null, indexed
 `start_time`	|    date    |	not null
 `end_time`	|    date    |	not null
