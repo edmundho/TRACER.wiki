@@ -3,7 +3,7 @@
 * `/login`
 * `/signup`
 * `/dashboard` - activity/routes feed homepage
-* `/routes` - user's routes
+* `/routes` - user's past routes
 * `/routes/new` - new route/activity
 * `/user` - user profile 
 
