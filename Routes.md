@@ -7,6 +7,7 @@
 * `/routes/new` - new route/activity
 * `/user` - user profile 
 * `/routebuilder` - route builder 
+* `/routes/:id` - route show
 
 
 ## API Endpoints
