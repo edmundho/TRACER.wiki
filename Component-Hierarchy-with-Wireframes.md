@@ -11,10 +11,11 @@
 * Containers
   * `RoutesIndexContainer` (friend activity feed)/`ProfileIndexContainer` (own feed)
     * `RoutesIndexItem` component
+      * State: `routes[:id]`, `users[:id]`
   * `StatsSidebarContainer`
     * `StatsSidebar` component
-* Route
-  * `/dashboard`
+      * State: `users[:id].routes`
+* Route: `/dashboard`
 
 ![](https://lh3.googleusercontent.com/BRuuD6U9Er1HDbF9dj_q61GcXPI6Sf8xmpIFPlAcvdtIb041ScQnaOi2yhmEqpGtrjxiTgNCyjMWPfReKUw7vgcoaj42d3HblojMNJhK_P8e6icFmg711ToS2qBkltBiLhXbKxu-CFeF3EEN1IkHtscbC3tAisfOu5avBZ4eMN8uHdjcQ7yJI6BuqGQswhDtO34IhwM2ovlTBGyvYkC_CQvupV-5TF36ZO51j63wraDyEaiQYnPu4ln3NYNM0bVHg8CgJGbhESaWbn0SMDJHNJyp_JkSSPJrLB9fwAfSjUHlvb2FvBI9VHSzMzljTBHgSzSH6wjYPtcYH650tHIXES_BXInmXpR7P1XnZp4BiqZ9XMOWmJLzZqRIvuz8gH5stySsrzfyfgnWzViTHsJe5OOx1wXoDQ_MAPl5HjlxyW_50PjO2kQT4TmawX1-T1XqI3RLDQ-xoPXC7cPAcR5HvIv_0J1Raq2APeG4-QmP7ZkWaytYxX07pahijZPEufaH8p2fB2hNoe3emQ_kPBYZaDwkP3NWEQn8IGCRLnnXkSH_In3EDa38UBlXJuGiOf-R5qDVQoYFcm_QXdHw6vPYa3X1SPDO_LW2FSjT5iVuHRe-DUU1bsjpzWhXeLMF_VbO5P4wlthGQajqkKPHoI2qWAO7h0sf-u3acA=w1920-h1080-no)
 
@@ -38,42 +39,49 @@
 ### Log In Page
 * `loginContainer`
   * `login` component
-* Route
-  * `/login`
+* Route: `/login`
+* State: `errors.login`
+
 
 ![](https://lh3.googleusercontent.com/jpN0T3IRHiPvQ-6JIq0lJbXfQLGSDB62auQN9E4aCNXpZbahHZoV9jOiLQqW1Bv7PXWQ53kW22YbMPbCoZvi7EeCBkvDwdeGED3jCaObT3WNx2fX4YzdubTvKxwSF6tPadCL4NM8c3U93a4fwYSW0GOncrXm71_UPB0mQjx0lD_TcBrdrcbEFrN9emV7cgOLHMcj2Qvp5ePs84m2_fjNeuUK-Q-SJspxhIm5aP3QFTjqnUPlTHSsaMBPQdF0ni7Wc3tLLD1e1JF19kZalFq6DCYQorJNDs3orvtfQRD8bNgX0jNTDy4CKnPKY7tj1q3EtgjU_KeJjN1VKyhefne0EObAQD_cAX3PXyXjMtbDCIDkc8Nh3QwLO3wKR5dmwbUYWciFONQTuY3zvxaonyfzoivdSoPiI_N0V4tjtSy3nFQEyJ92DAO8euhgtgGwO8Oy2Fyr0FU0aAUXkpcncMS8TqDAVtVmn4UibBi4iz40Tiyc4HcmEXcVHw4MEvMne4h0Apxh71ammqd6Ghi14qi0IPN1LEaXoMW_xEDoVmbFfNTUXAeYYXcf6crDmwq-IveiIJxg7Xr98sUqvY3fUd6FHx9e_HrLFfN6rBfcjY5mssfcw30-dtiP-9WeCckJ4evc9OyObf05uzwaV-HJZgteSzBgguD1WShbwQ=w1920-h1080-no)
 
 ### Sign Up Page
 * `signupContainer`
   * `signup` component
-* Route 
-  * `/signup`
+* Route: `/signup`
+* State: `errors.signup`
 
 ![](https://lh3.googleusercontent.com/t7Xp0VzUVrXednhXDYlyZZ4U82HFDyEmDHEsqVymN0leAR16zLFa29B96AYMOXL-brEiSEZgV0PzxORefozHj4sOvAcmAFpUrC36p6jfmLBjk0MtkiKfFLn_yunDslTOc2BBppCEGHr33Odgly_cKMx0S3HBBODHomQeWYmBVE4ZpfJtLW27fSXLDHk3VsP3J-ctlQpmDQ46q5w1uKssv06gfsuwJjddPCM7L8n1b0CmJr1XQDml7FfeGGfJOe29IvVdrz5nYLLPxWwCjLhMEWlQWptE7TXk6sMRCUke3zuq8wRFSyM8uVg6LbB00pky6VLc8AUd-yeuPb0QGhKOpg4lKTilAKAIx5CSywkE3jPBBA6_q5jqGXtbqjlhEXjre0Cmfe9nuf_PjE4zzttacIMNDcmTjpLu1TIsZgMYDqAdrrejxhBGyrdunXbj6Fd97PzJHukq6caKKBI6sv8C_JAMsI9OnzNAiMxBQUI4dgm52uA-gknSFMlh0GGBw2hYrrPx_f05XVwhe-vYUgKDIIlKPyyOWFhhUcmeXtgSMiYnS43QQNnkogj_Q7lcuJQQabX8plqK6qHY5yem_I1wVCiAvYAn0RuVDPbDaft5myZ6mxYrEIVlk7SUenn7M1mhaAICvTsoH_Y9aN4RDVlvVyYtSiCEnrcPnQ=w1920-h1080-no)
 
 ### Splash Page
 ![](https://lh3.googleusercontent.com/wrpcA6bw2DtTv271Di64sdjkotpyyJD380ILzMsCUTl4GixKlmR1Khsw5pLkELP-6oLgsABCq0GoQTX2zEZf2UdXbtG51hxjNVCQZDSpfVyCIvAMboeZcFA5ZkSh82Q7aCHacK6-JFsqp75mGYKEX6xmb4LzlEl4fhrwNZ_4GsEV5PsYLUR7EVSwc1EiY8HBRtcvVlznWfdFSkOnNOKdPVYWP8vBGRqpB8cjV6z_mljkFh_I0z_ZV27FHEF6Pu84CsAgmCJq5qXWIYTVWrTSZnzEui4iKrOpdBy4z4_FOxdO5IpxfnLN7tIxDRJN7EiSumcoG-qLET69XqFVtUVYzkadYdLwr4ln26qBoGshcFC7pfuahM7tboKC8NNq5dSJD-rE2P63np35RX73NoNzAaKFjk9WSkqKpPTPTnwc7QueYOKMPpPMj_ykpcpEpBe0Fu5SdXp1aKMw-MBDPbGIgPD1fJ21U_BbS3996UChbwqB9KIbPqYwQ7esGrwOyVsPji0aFCfBQ05UB4Ge58u6G2uBj8VrmwwcP29kVjTGo94alBi7OLopiib4_Iw452sgf7zLjhGstMyPwC03oHyLVKInRK3kKh8YPQM3wNUWorSFlqeOxxWBaGJJsoNgNxK31pNSdF62hqQmy5rXnpfYsOY-pWxVQ3lcpA=w1920-h1080-no)
 
+* Route: `/`
+* State: `ui`
+
 
 ### Past Routes
 * `RoutesContainer`
   * `RoutesIndex`
+    * Route: `/routes`
     * `RoutesIndexItem`
-    * Route
-      * `/routes`
-  * `RouteShowContainer`
+    * State: `routes[:id]`, `users[:id]`
+  * `RouteShowContainer` 
     * `RouteShow`
-    * Route
-      * `/routes/:id`
+    * Route: `/routes/:id`
+    * State: `routes[:id]`, `comments[:id]`, `photos[:id]`, `users[:id]`
 
 ![](https://lh3.googleusercontent.com/TsU4gaCI3IEXgbM4Y-bD6LpiqTeor92v0fv9-X5ESMMYnxVtaeNJ58tAzOXv3JmMzb1yFpZA3vKUfrfAXVso3N3ujPdv1kg7yqxHBWLwAEwy722iSgZjgzhQ9Fx7wKav5_qibud3s3sUpZJ8S5-eLfS5qKiM4vUREN7RgDclB7p3zNwU3VFpYNHrDMiKMnhG1v9QRCB7B5F44WK1FqMD2fnxWPYEz-_PTnEO1ansQW4X_5p1d00JxCh-Wc1RMCkZ9ph9EB5b8HMe3Q-3gzFg1ek4ot2uSvyWPpb0x_-he1w6SKeZs-4ohQ9By8NxEw1un1dZwGPwTjAObLcvD33QcABmaivmDWvHe5jExMBkbMt32HjESKfFIYSQ4CXv69XQ5ybAWCFCqpqthpsySdpeKZEyTpHq3Bv200llDpXtu4cxQHR_dlqLcx5EwhHYEdVcToSzs8j-62Tm3KhoCMLaH7FTJkSCiDXEtxEjmQBIFS-js1w_FygN69Fn7oTRm2_OhP8K2tDCwTxnHLNuQGKNFU8xLLdPjRdWENcsH7GXbPR2MnxtNUCFT8iNaiirAFWVL-Pxk1o0lVSSBt4uDZHHqSSbP5Py9FfnnxPKIS_EkuWmNU_0Jo489jNj97QaxVbOkAPygBgBuGaM-pSXpVFyqZ7Wcu_Qd7B7-w=w1920-h1080-no)
 
 ### New Activity/Route
 * `RouteForm`
-  * `/routes/new`
+* Route: `/routes/new`
+* State: `errors.routeForm`
 
 ![](https://lh3.googleusercontent.com/bG-FaBAkbqF9Rk1lVI8z4MJelMqOvrkG69yCg0GjYAsNHVPSIVAE2ysrorODTsttS32A8-v4uleFLRJ5diRBMFf5E46avaaY3oQRxV_I_PS1bUBMgKULnngMSv5ftQ-tddvt4RL2z6njhRvdu2KT_NkrWFVTB3N3A-UjR7Vxw_Gh-b0yUUVet5pO6655L6CcmqVS2t9XT7qUOA1D-aYXkwjNHj4Tx_veNWIbE5boQqfPt40nD89zhwT2CTHD1xdGQ6WnQdira6pGFzDj2wIBIrYsXnIHkNOgN4N6Epy2jL4ZM2fNfBLRENCRgGQGT-Hh5x48Nb5Ytwa9i9_35aH_wIBDx_UIfUZTlQLkIRcR2_dm91oR8NaJeZzOtnXLXODV740C_JjgZZiV2yxvspJmDLL52_CSd2GXHQGVmcwBClH9Y4BKwwXB96B9lYHR8clp4Mf-sqUJYMlmFSKaKBCI35sHLWvow6QBK-pfssnVtqkXxkaTw6sGp0qEvwPNorgwra0EzzOdX5MGdQc0oGg0AedzqdE6TiI2zoM3xmTfRsy9LAoHmHIIDmGciQpG2OmWQyP5_Ule9rPsoIpN6SBVetsXs6PEaO_k0UC7CqMGFjpaKlyBFTEnOqvQZPMoQLUCjlbjFxd73LyBJfkC8QOjmZYeHyZPT79YMw=w1920-h1080-no)
   * `RouteBuilder` component
-    * `/routebuilder`
+    * Route: `/routebuilder`
+    * State: `ui`
+
 ![](https://lh3.googleusercontent.com/Y7ccc1Ng7l63-jxeIrfwasmjb05I7nvjexdzSSqqc8hF0n5gHNlOSVQrW9C6jYrsDIUCIsoKHYuJclMxvUy2YRteSq2gXSsttiGiGjOznBVEXQRBgQwqNM9e0leFpBki_AqU_vsEapdJcHD7LxP1B4ilKyALh1VOLdmSv7adVHV2deF28IIHByh97Zlys3uMS48mEBdqRepdkrOvNLS8Yrd3nDC6lzAyNGNePaM6NggCzglSU8zu6JE3gn-Fzke2b3qRQYjvchXiCTShhnvVp6gSZ0dVO4nQ_ZyCW-scSTp3m1XVi8j6-EEhoNbD1UBj2GBHQhQ8LfMlBxSszM5bhSYO3Hsi-nDRActdHYF4n8fuWhpVGUUgVU-z2Ua1iS9NfwBeq8rl8W5ll6gn6Spno8JfO3nh4MsQ9WYc4sYbpkhMSfc9okFxAQ16zjJIibiDpDia45YR4TnZ00cR3utgJDyPJ_0VUIKCTgs91V6ZYCTAQmAYX6R0Vyp2x8dnjRaJo4tUuXJ6Det4-1lXU6tuGmv21PvKe6YgWwNSKYI3GHLH9rWeczRL0FwmTS5n-X4z6GroV9YBlZC_HFsbO6GxPR2T1Ak7rLBMV20DfxLH4wU6-eeqFZ3EXLxljTrgXj-wrojPsBpmOa-3EOzTwKabO0tkqMRBUMriuQ=w1920-h1080-no)
 
