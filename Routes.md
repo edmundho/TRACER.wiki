@@ -11,15 +11,15 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users/:id`
-* `POST /api/users`
+* `GET /api/users/:id` - fetches user profile/show data
+* `POST /api/users` - posts new user to database
 
 ### `routes(activities)`
-* `GET /api/routes`
-* `POST /api/routes`
+* `GET /api/routes` - fetches all routes
+* `POST /api/routes` - posts new routes to database
 
 ### `photos`
-* `POST /api/photos`
+* `POST /api/photos` 
 
 ### `comments`
 * `POST /api/comments`
