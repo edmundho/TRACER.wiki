@@ -26,7 +26,8 @@ username |	string	    |   not null, unique, indexed
 `end_time`	|    date    |	not null
 `distance`	|    integer |	not null
 `elevation`	|    integer  |	not null
-`map_url`	        |    string  |	not null
+`map_img_url`	        |    string  |	not null
+`polyline_string` | string | not null
 
 * `has_one user`
 * `has_many :photos, :comments`
