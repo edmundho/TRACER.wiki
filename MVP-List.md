@@ -1,4 +1,5 @@
 ##  Strava Clone MVP List
+* Running/cycling/activity tracking app with routes, friends, stats, and data
 1. Creating Routes
 2. Saving Workouts
 3. Workout Feed
