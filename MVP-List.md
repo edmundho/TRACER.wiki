@@ -1,11 +1,11 @@
 ##  Strava Clone MVP List
-* Creating Routes
-* Saving Workouts
-* Workout Feed
-* Workout Stats/Totals
-* Bonus: Friends
-* Bonus: Workout Comments
-* Bonus: Social Feed
+1. Creating Routes
+2. Saving Workouts
+3. Workout Feed
+4. Workout Stats/Totals
+5. Bonus: Friends
+6. Bonus: Workout Comments
+7. Bonus: Social Feed
 
 
 ### 1. New account creation, login, and guest/demo login (06/06/2018 - 1.5 days)
