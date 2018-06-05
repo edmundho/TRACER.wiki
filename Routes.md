@@ -6,6 +6,7 @@
 * `/routes` - user's past routes
 * `/routes/new` - new route/activity
 * `/user` - user profile 
+* `/routebuilder` - route builder 
 
 
 ## API Endpoints
