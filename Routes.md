@@ -19,8 +19,8 @@
 * `POST /api/routes` - posts new routes to database
 
 ### `photos`
-* `POST /api/photos` 
+* `POST /api/photos` - posts new photo to database
 
 ### `comments`
-* `POST /api/comments`
+* `POST /api/comments` - posts new comment to database
 
