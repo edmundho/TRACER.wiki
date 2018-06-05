@@ -9,7 +9,7 @@ username |	string	    |   not null, unique, indexed
 `first_name`  |	string	  |      not null
 `last_name`  |	string	   |     not null
 `birthday`    |	date	    |    not null
-`profile_pic`  |	string	|
+`profile_pic`  |	string	| default avatar
 
 * ```has_many :routes, :comments, :photos```
 		
