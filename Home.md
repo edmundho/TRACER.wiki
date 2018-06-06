@@ -1,9 +1,9 @@
-Welcome to the strava_fsp wiki!
+Welcome to the TRACER wiki!
 
 
-# strava_fsp Proposal
+# TRACER Proposal
 
-[strava_fsp Heroku]() 
+[TRACER Heroku]() 
 
 
 
