@@ -8,7 +8,7 @@ username |	string	    |   not null, unique, indexed
 `session_token`|	string	  |      not null, indexed, unique
 `first_name`  |	string	  |      not null
 `last_name`  |	string	   |     not null
-`birthday`    |	date	    |    not null
+`birthday`    |	date	    |    not null, default 01/01/2000
 `profile_pic`  |	string	| default avatar
 
 * ```has_many :routes, :comments, :photos```
