@@ -22,8 +22,8 @@ username |	string	    |   not null, unique, indexed
 `title`          |     string  |    not null
 `type`	       |    integer      |	not null, indexed, rails enum
 `date`	       |     date    |    not null, indexed
-`start_time`	|    date    |	not null
-`end_time`	|    date    |	not null
+`start_time`	|    datetime    |	not null
+`end_time`	|    datetime    |	not null
 `distance`	|    integer |	not null
 `elevation`	|    integer  |	not null
 `map_img_url`	        |    string  |	not null
