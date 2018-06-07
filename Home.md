@@ -3,7 +3,7 @@ Welcome to the TRACER wiki!
 
 # TRACER Proposal
 
-[TRACER Heroku](https://tracer-tracker.herokuapp.com/#/) 
+[TRACER Live Site](https://tracer-tracker.herokuapp.com/#/) 
 
 
 
