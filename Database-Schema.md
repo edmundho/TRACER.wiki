@@ -24,10 +24,10 @@ username |	string	    |   not null, unique, indexed
 `date`	       |     date    |    not null, indexed
 `start_time`	|    datetime    |	not null
 `end_time`	|    datetime    |	not null
-`distance`	|    integer |	not null
-`elevation`	|    integer  |	not null
+`distance`	|    float |	not null
+`elevation`	|    float  |	not null
 `map_img_url`	        |    string  |	not null
-`polyline_string` | string | not null
+`polyline_string` | text | not null
 
 * `has_one user`
 * `has_many :photos, :comments`
