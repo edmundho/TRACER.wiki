@@ -34,13 +34,13 @@ username |	string	    |   not null, unique, indexed
 :---: | :---: | :---: 
 `id`	     |     integer  |	not null, primary key
 `user_id`	      |      integer  |	not null, foreign key, indexed
-`title`          |     string  |    not null
-`sport`	       |    integer      |	not null, indexed, rails enum
-`date`	       |     datetime    |    not null, indexed
-`duration`	|    integer    |	not null
-`distance`	|    float |	not null
-`elevation`	|    float  |	not null
-`route_id` | integer | not null, foreign key
+`title`          |     string  |    not null, default: Evening ride
+`sport`	       |    integer      |	not null, indexed, rails enum, default: 0
+`date`	       |     datetime    |    not null, default: now
+`duration`	|    integer    |
+`distance`	|    float |
+`elevation`	|    float  |
+`route_id` | integer | foreign key
 
 * `has_one user`
 * `has_many :photos, :comments`
