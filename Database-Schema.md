@@ -25,6 +25,8 @@ username |	string	    |   not null, unique, indexed
 `elevation`	|    float  |	not null
 `description`	        |    text  |	
 `polyline_string` | text | not null
+`origin` | string | not null
+`destination` | string | not null
 
 * `has_one user`
 
@@ -40,6 +42,7 @@ username |	string	    |   not null, unique, indexed
 `duration`	|    integer    |
 `distance`	|    float |
 `elevation`	|    float  |
+`description` | text |
 `route_id` | integer | foreign key
 
 * `has_one user`
