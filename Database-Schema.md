@@ -36,9 +36,9 @@ username |	string	    |   not null, unique, indexed
 :---: | :---: | :---: 
 `id`	     |     integer  |	not null, primary key
 `user_id`	      |      integer  |	not null, foreign key, indexed
-`title`          |     string  |    not null, default: Evening ride
+`title`          |     string  |    not null
 `sport`	       |    integer      |	not null, indexed, rails enum, default: 0
-`date`	       |     datetime    |    not null, default: now
+`date`	       |     datetime    |    not null
 `duration`	|    integer    |
 `distance`	|    float |
 `elevation`	|    float  |
