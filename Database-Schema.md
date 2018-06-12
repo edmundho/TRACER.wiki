@@ -13,21 +13,35 @@ username |	string	    |   not null, unique, indexed
 
 * ```has_many :routes, :comments, :photos```
 		
-### `routes` (activities)
+### `routes`
 
 **column name** |**data type** |**details**
 :---: | :---: | :---: 
 `id`	     |     integer  |	not null, primary key
 `user_id`	      |      integer  |	not null, foreign key, indexed
 `title`          |     string  |    not null
-`type`	       |    integer      |	not null, indexed, rails enum
+`sport`	       |    integer      |	not null, indexed, rails enum
+`distance`	|    float |	not null
+`elevation`	|    float  |	not null
+`description`	        |    text  |	
+`polyline_string` | text | not null
+
+* `has_one user`
+
+### `activities`
+
+**column name** |**data type** |**details**
+:---: | :---: | :---: 
+`id`	     |     integer  |	not null, primary key
+`user_id`	      |      integer  |	not null, foreign key, indexed
+`title`          |     string  |    not null
+`sport`	       |    integer      |	not null, indexed, rails enum
 `date`	       |     date    |    not null, indexed
 `start_time`	|    datetime    |	not null
 `end_time`	|    datetime    |	not null
 `distance`	|    float |	not null
 `elevation`	|    float  |	not null
-`map_img_url`	        |    string  |	not null
-`polyline_string` | text | not null
+`route_id` | integer | not null, foreign key
 
 * `has_one user`
 * `has_many :photos, :comments`
