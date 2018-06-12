@@ -37,8 +37,7 @@ username |	string	    |   not null, unique, indexed
 `title`          |     string  |    not null
 `sport`	       |    integer      |	not null, indexed, rails enum
 `date`	       |     date    |    not null, indexed
-`start_time`	|    datetime    |	not null
-`end_time`	|    datetime    |	not null
+`duration`	|    integer    |	not null
 `distance`	|    float |	not null
 `elevation`	|    float  |	not null
 `route_id` | integer | not null, foreign key
